@@ -8,8 +8,12 @@ This is our team's final project: an object-oriented analysis and design of a Li
 .
 ├── README.md
 └── docs/
+    ├── decisions-and-assumptions.md # Team decisions and assumptions beyond the assignment
     ├── assignment/
     │   └── Final Project.pdf   # Original assignment description
-    └── requirements/
-        └── requirements_wip.md # Working list of requirements (in progress)
+    ├── requirements/
+    │   └── requirements_wip.md # Working list of requirements (in progress)
+    └── use-cases/
+        ├── README.md           # Actors, use case index, key terms, decisions, open issues
+        └── ucNN-*.md           # One document per use case (UC1 to UC10)
 ```
