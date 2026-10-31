@@ -15,10 +15,10 @@ There is no guest or public actor. Every use case requires a logged-in Member or
 
 | UC | Use Case | Primary Actor | Level | Detail | Assignment Reqs |
 |---|---|---|---|---|---|
-| [UC1](uc01-search-catalog.md) | Search Catalog | Member | User goal | Casual | 4 |
-| [UC2](uc02-borrow-item.md) | Borrow Item | Member | User goal | Fully dressed | 8, 9, 10, 11 |
-| [UC3](uc03-return-item.md) | Return Item | Member | User goal | Fully dressed | 12, 13, 14, 17 |
-| [UC4](uc04-reserve-item.md) | Reserve Item | Member | User goal | Fully dressed | 15, 16 |
+| [UC1](UC01-search-catalog.md) | Search Catalog | Member | User goal | Casual | 4 |
+| [UC2](UC02-borrow-item.md) | Borrow Item | Member | User goal | Fully dressed | 8, 9, 10, 11 |
+| [UC3](UC03-return-item.md) | Return Item | Member | User goal | Fully dressed | 12, 13, 14, 17 |
+| [UC4](UC04-reserve-item.md) | Reserve Item | Member | User goal | Fully dressed | 15, 16 |
 | [UC5](uc05-cancel-reservation.md) | Cancel Reservation | Member | User goal | Casual | 16, 17 |
 | [UC6](uc06-view-my-account.md) | View My Account | Member | User goal | Casual | 6, 7, 14 |
 | [UC7](uc07-view-checkout-history.md) | View Checkout History | Member | User goal | Casual | 7 |

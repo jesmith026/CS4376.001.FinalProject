@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cb76f6bd423a0577",
+        "id": "189911aed525c166",
         "type": "tabs",
         "children": [
           {
-            "id": "68529ac3d8d7082f",
+            "id": "6dc5ae54f681c102",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "decisions-and-assumptions.md",
+                "file": "use-cases/UC01-search-catalog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "decisions-and-assumptions"
+              "title": "UC01-search-catalog"
             }
           }
         ]
@@ -188,14 +188,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "68529ac3d8d7082f",
+  "active": "6dc5ae54f681c102",
   "lastOpenFiles": [
-    "use-cases/uc03-return-item.md",
-    "use-cases/uc02-borrow-item.md",
-    "use-cases/uc01-search-catalog.md",
+    "use-cases/UC04-reserve-item.md",
+    "use-cases/UC03-return-item.md",
+    "use-cases/UC01-search-catalog.md",
+    "use-cases/UC02-borrow-item.md",
+    "requirements/1. Functional Requirements.md",
+    "requirements/0. Product Owner Decision and Assumption Log.md",
+    "requirements/2. Non-Functional Requirements.md",
+    "use-cases/README.md",
+    "requirements/requirements_wip.md",
+    "requirements/1. Functional Requirements",
+    "requirements/3. Configurability Requirements.md",
+    "decisions-and-assumptions.md",
     "use-cases/uc07-view-checkout-history.md",
-    "use-cases/uc09-manage-catalog.md",
-    "use-cases/uc04-reserve-item.md",
-    "requirements/requirements_wip.md"
+    "use-cases/uc09-manage-catalog.md"
   ]
 }
