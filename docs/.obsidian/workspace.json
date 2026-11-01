@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "189911aed525c166",
+        "id": "fb9a7c00972149ee",
         "type": "tabs",
         "children": [
           {
-            "id": "6dc5ae54f681c102",
+            "id": "f8e2997cb9387dea",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "use-cases/UC01-search-catalog.md",
+                "file": "use-cases/UC15-update-library-title.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "UC01-search-catalog"
+              "title": "UC15-update-library-title"
             }
           }
         ]
@@ -188,11 +188,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "6dc5ae54f681c102",
+  "active": "f8e2997cb9387dea",
   "lastOpenFiles": [
+    "use-cases/UC15-update-library-title.md",
+    "use-cases/UC14-add-library-title.md",
+    "use-cases/UC13-reactivate-member.md",
+    "use-cases/UC12-suspend-member.md",
+    "use-cases/UC11-update-member-information.md",
+    "use-cases/UC10-register-member.md",
+    "use-cases/UC09-pay-charges.md",
+    "use-cases/UC08-view-member-account.md",
+    "use-cases/UC07-view-borrowed-items.md",
+    "use-cases/xuc09-manage-catalog.md",
+    "use-cases/xuc10-log-in.md",
+    "use-cases/UC06-view-reservations.md",
+    "use-cases/UC05-cancel-reservation.md",
     "use-cases/UC04-reserve-item.md",
-    "use-cases/UC03-return-item.md",
     "use-cases/UC01-search-catalog.md",
+    "use-cases/UC03-return-item.md",
     "use-cases/UC02-borrow-item.md",
     "requirements/1. Functional Requirements.md",
     "requirements/0. Product Owner Decision and Assumption Log.md",
@@ -201,8 +214,6 @@
     "requirements/requirements_wip.md",
     "requirements/1. Functional Requirements",
     "requirements/3. Configurability Requirements.md",
-    "decisions-and-assumptions.md",
-    "use-cases/uc07-view-checkout-history.md",
-    "use-cases/uc09-manage-catalog.md"
+    "decisions-and-assumptions.md"
   ]
 }

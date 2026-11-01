@@ -19,12 +19,12 @@ There is no guest or public actor. Every use case requires a logged-in Member or
 | [UC2](UC02-borrow-item.md) | Borrow Item | Member | User goal | Fully dressed | 8, 9, 10, 11 |
 | [UC3](UC03-return-item.md) | Return Item | Member | User goal | Fully dressed | 12, 13, 14, 17 |
 | [UC4](UC04-reserve-item.md) | Reserve Item | Member | User goal | Fully dressed | 15, 16 |
-| [UC5](uc05-cancel-reservation.md) | Cancel Reservation | Member | User goal | Casual | 16, 17 |
-| [UC6](uc06-view-my-account.md) | View My Account | Member | User goal | Casual | 6, 7, 14 |
-| [UC7](uc07-view-checkout-history.md) | View Checkout History | Member | User goal | Casual | 7 |
-| [UC8](uc08-manage-members.md) | Manage Members | Librarian | User goal | Casual | 5 |
-| [UC9](uc09-manage-catalog.md) | Manage Catalog | Librarian | User goal | Casual | 1, 2, 3 |
-| [UC10](uc10-log-in.md) | Log In | Member | Subfunction | Brief | (assumption) |
+| [UC5](UC05-cancel-reservation.md) | Cancel Reservation | Member | User goal | Casual | 16, 17 |
+| [UC6](UC08-view-member-account.md) | View My Account | Member | User goal | Casual | 6, 7, 14 |
+| [UC7](UC07-view-borrowed-items.md) | View Checkout History | Member | User goal | Casual | 7 |
+| [UC8](UC11-update-member-information.md) | Manage Members | Librarian | User goal | Casual | 5 |
+| [UC9](xuc09-manage-catalog.md) | Manage Catalog | Librarian | User goal | Casual | 1, 2, 3 |
+| [UC10](xuc10-log-in.md) | Log In | Member | Subfunction | Brief | (assumption) |
 
 UC2, UC3, and UC4 are the candidates for the partial implementation.
 
