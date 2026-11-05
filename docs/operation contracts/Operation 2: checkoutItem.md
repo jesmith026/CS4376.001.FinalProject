@@ -1,13 +1,14 @@
 ## Operation 2: checkoutItem
 
 ### Operation
-- checkoutItem(memberID, librarianID)
+- checkoutItem(memberID, copyID, librarianID)
 - memberID: String
-- titleID: String
+- copyID: String
+- librarianID: String
 
 
 ### Cross References
-- Use Cases: Member and Reservation
+- Use Cases: Member, PhysicalCopy, Librarian
 - Member places Reservation
 
 
