@@ -26,7 +26,7 @@
 - **l.status** is updated to equal to **completed**
 - **PhysicalCopy.condition** is equal to **currentCondition**
 - **If** the return date is past the due date:
-     - First nested list item
+     - A new **Charge** instance named **"c"** has been created
      - Second nested list item
 
 
