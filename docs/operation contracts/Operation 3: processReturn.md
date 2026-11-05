@@ -14,18 +14,15 @@
 
 
 ### Preconditions
-- **PhysicalCopy** with **id = copyID** exists and **availabilityStatus** is equal to **Available**
+- **PhysicalCopy** with **id = copyID** exists and is associated to **Loan** that is active
 - **Librarian** with **id = librarianID** exists
 
 
 
 
 ### Postconditions
-- A new **Loan** instance named **"l"** was created
-- **l.id** was initialized
-- **l.checkoutDate** was set to the current date
-- **l.dueDate** was set based on library policy and the type of item that was checked out
-- **l.dailyFineRate** was set to the policy rate
+- The **Loan** instance named **"l"** that was active and was associated with the copy is retrieved 
+- **l.returnDate** was set to the current date
 - **l.status** is equal to **active**
 - **PhysicalCopy.availabilityStatus** is equal to **Checked Out**
 - Association was formed between **Member** and **"l"** based on **"accepts"**
