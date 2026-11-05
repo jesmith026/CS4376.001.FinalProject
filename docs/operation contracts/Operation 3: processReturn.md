@@ -23,8 +23,12 @@
 ### Postconditions
 - The **Loan** instance named **"l"** that was active and was associated with the copy is retrieved 
 - **l.returnDate** was set to the current date
-- **l.status** is equal to **active**
-- **PhysicalCopy.availabilityStatus** is equal to **Checked Out**
-- Association was formed between **Member** and **"l"** based on **"accepts"**
-- Association was formed between **Librarian** and **"l"** based on **"checks out"**
-- Association was formed between **PhysicalCopy** and **"l"** based on **"loan history"**
+- **l.status** is updated to equal to **completed**
+- **PhysicalCopy.condition** is equal to **currentCondition**
+- **If** the return date is past the due date:
+     - First nested list item
+     - Second nested list item
+
+
+
+- Association was formed between **Librarian** and **"l"** based on **"processes return"**
