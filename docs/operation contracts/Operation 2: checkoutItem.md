@@ -8,23 +8,27 @@
 
 
 ### Cross References
-- Use Cases: Member, PhysicalCopy, Librarian
-- Member places Reservation
+- Use Cases: Member, Loan, Librarian
+- An item is checked out
 
 
 
 ### Preconditions
 - **Member** with **id = memberID** exists and **status** is equal to **active**
-- **LibraryTitle** with **id = titleID** exists
+- **PhysicalCopy** with **id = copyID** and **availabilityStatus** is equal to **Available**
+- **Librarian** with **id = librarianID** exists
 
 
 
 
 ### Postconditions
-- A new **Reservation** instance named **"r"** was created
-- **r.reservationID** was initialized
-- **r.reservationDateTime** was set to the current date and time
-- **r.reservationStatus** was set to **Pending**
-- **r.queuePosition** is assigned based on the existing reserevations for this title
-- Association was formed between **Member** and **"r"** based on **"places"**
-- Association was formed between **LibraryTitle** and **"r"** based on **"for"**
+- A new **Loan** instance named **"l"** was created
+- **l.id** was initialized
+- **l.checkoutDate** was set to the current date
+- **l.dueDate** was set based on library policy and the type of item that was checked out
+- **l.dailyFineRate** was set to the policy rate
+- **l.status** is equal to **active**
+- **PhysicalCopy.availabilityStatus** is equal to **Checked Out**
+- Association was formed between **Member** and **"l"** based on **"accepts"**
+- Association was formed between **Librarian** and **"l"** based on **"checks out"**
+- Association was formed between **PhysicalCopy** and **"l"** based on **"loan history"**
