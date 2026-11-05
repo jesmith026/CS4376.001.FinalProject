@@ -15,7 +15,7 @@
 
 ### Preconditions
 - **Member** with **id = memberID** exists and **status** is equal to **active**
-- **PhysicalCopy** with **id = copyID** and **availabilityStatus** is equal to **Available**
+- **PhysicalCopy** with **id = copyID** exists and **availabilityStatus** is equal to **Available**
 - **Librarian** with **id = librarianID** exists
 
 
