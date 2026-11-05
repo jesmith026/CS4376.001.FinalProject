@@ -1,17 +1,33 @@
-## Use-Case Information
-**Scope:** Library Management System
-**Level:** User Goal
-**Primary Actor:** Member
-**Supporting Actor:** Librarian
-### Stakeholders and Interests
-- **Member:** Wants to locate library resources, browse available titles, and determine whether a desired resource is available for borrowing or reservation.
-- **Librarian:** Wants to locate library resources and review catalog information while assisting members or performing library operations.
-- **Library:** Wants users to have accurate, current catalog information while preventing unauthorized access or modification of library records.
+## Operation 3: processReturn
+
+### Operation
+- processReturn(copyID, librarianID, currentCondition)
+- copyID: String
+- librarianID: String
+- currentCondition: String
+
+
+### Cross References
+- Use Cases: Loan and Librarian
+- An item is returned
+
+
+
 ### Preconditions
-- The user is authenticated.
-- The user has permission to access the library catalog.
-### Success Guarantee
-- The system presents library titles matching the user's search criteria.
-- The user can view catalog information and current availability for selected titles.
-- Search criteria are preserved while the user navigates between results and title details.
-- No catalog, circulation, loan, or reservation records are modified.
+- **PhysicalCopy** with **id = copyID** exists and **availabilityStatus** is equal to **Available**
+- **Librarian** with **id = librarianID** exists
+
+
+
+
+### Postconditions
+- A new **Loan** instance named **"l"** was created
+- **l.id** was initialized
+- **l.checkoutDate** was set to the current date
+- **l.dueDate** was set based on library policy and the type of item that was checked out
+- **l.dailyFineRate** was set to the policy rate
+- **l.status** is equal to **active**
+- **PhysicalCopy.availabilityStatus** is equal to **Checked Out**
+- Association was formed between **Member** and **"l"** based on **"accepts"**
+- Association was formed between **Librarian** and **"l"** based on **"checks out"**
+- Association was formed between **PhysicalCopy** and **"l"** based on **"loan history"**
