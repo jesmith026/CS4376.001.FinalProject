@@ -25,10 +25,20 @@
 - **l.returnDate** was set to the current date
 - **l.status** is updated to equal to **completed**
 - **PhysicalCopy.condition** is equal to **currentCondition**
-- **If** the return date is past the due date:
-     - A new **Charge** instance named **"c"** has been created
-     - Second nested list item
 
+
+- **If** the return date is past the due date:
+     - A new **Charge** instance named **"c"** was created with **type = 'Late Fine'** and a calculated **amount**
+     - Association was formed between **"l"** and **"c"**
+ 
+- **If** a **Reservation** exists for **LibraryTitle**:
+     - A new **Hold** instance named **"h"** was created
+     - **PhysicalCopy.availabilityStatus** was updated to equal to **'OnHold'**
+     - Association was formed between **PhysicalCopy** and **"h"** based on **"put on"**
+     - Association was formed between the next **Reservation** and **"h"** based on **"necessitates"**
+
+- **Else**:
+     - **PhysicalCopy.availabilityStatus** was updated to equal to **'Available'**
 
 
 - Association was formed between **Librarian** and **"l"** based on **"processes return"**
