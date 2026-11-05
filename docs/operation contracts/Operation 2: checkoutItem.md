@@ -1,17 +1,29 @@
-## Use-Case Information
-**Scope:** Library Management System
-**Level:** User Goal
-**Primary Actor:** Member
-**Supporting Actor:** Librarian
-### Stakeholders and Interests
-- **Member:** Wants to locate library resources, browse available titles, and determine whether a desired resource is available for borrowing or reservation.
-- **Librarian:** Wants to locate library resources and review catalog information while assisting members or performing library operations.
-- **Library:** Wants users to have accurate, current catalog information while preventing unauthorized access or modification of library records.
+## Operation 2: checkoutItem
+
+### Operation
+- checkoutItem(memberID, librarianID)
+- memberID: String
+- titleID: String
+
+
+### Cross References
+- Use Cases: Member and Reservation
+- Member places Reservation
+
+
+
 ### Preconditions
-- The user is authenticated.
-- The user has permission to access the library catalog.
-### Success Guarantee
-- The system presents library titles matching the user's search criteria.
-- The user can view catalog information and current availability for selected titles.
-- Search criteria are preserved while the user navigates between results and title details.
-- No catalog, circulation, loan, or reservation records are modified.
+- **Member** with **id = memberID** exists and **status** is equal to **active**
+- **LibraryTitle** with **id = titleID** exists
+
+
+
+
+### Postconditions
+- A new **Reservation** instance named **"r"** was created
+- **r.reservationID** was initialized
+- **r.reservationDateTime** was set to the current date and time
+- **r.reservationStatus** was set to **Pending**
+- **r.queuePosition** is assigned based on the existing reserevations for this title
+- Association was formed between **Member** and **"r"** based on **"places"**
+- Association was formed between **LibraryTitle** and **"r"** based on **"for"**
