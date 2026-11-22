@@ -1329,8 +1329,8 @@
         <mxCell id="KVEX7sj_BTFuB9lLwipi-22" edge="1" parent="1" source="KVEX7sj_BTFuB9lLwipi-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="KVEX7sj_BTFuB9lLwipi-24">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="KVEX7sj_BTFuB9lLwipi-23" parent="1" style="html=1;whiteSpace=wrap;" value=":Loan" vertex="1">
-          <mxGeometry height="50" width="110" x="626" y="-130" as="geometry" />
+        <mxCell id="KVEX7sj_BTFuB9lLwipi-23" parent="1" style="html=1;whiteSpace=wrap;" value="loan :Loan" vertex="1">
+          <mxGeometry height="50" width="110" x="625" y="36" as="geometry" />
         </mxCell>
         <mxCell id="KVEX7sj_BTFuB9lLwipi-24" parent="1" style="html=1;whiteSpace=wrap;" value=":Loan" vertex="1">
           <mxGeometry height="50" width="110" x="626" y="240" as="geometry" />
@@ -1355,7 +1355,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KVEX7sj_BTFuB9lLwipi-33" parent="1" style="html=1;whiteSpace=wrap;" value=":PhysicalCopy" vertex="1">
-          <mxGeometry height="50" width="110" x="804" y="-130" as="geometry" />
+          <mxGeometry height="50" width="110" x="804" y="40" as="geometry" />
         </mxCell>
         <mxCell id="KVEX7sj_BTFuB9lLwipi-34" parent="1" style="html=1;whiteSpace=wrap;" value=":PhysicalCopy" vertex="1">
           <mxGeometry height="50" width="110" x="804" y="240" as="geometry" />
