@@ -2325,7 +2325,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-46" parent="1" style="html=1;whiteSpace=wrap;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="90" width="890" x="-210" y="380" as="geometry" />
+          <mxGeometry height="90" width="838" x="-210" y="380" as="geometry" />
         </mxCell>
         <mxCell id="OvKYySiEF1uVjN_rLDsc-3" edge="1" parent="1" source="OvKYySiEF1uVjN_rLDsc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="OvKYySiEF1uVjN_rLDsc-2">
           <mxGeometry relative="1" as="geometry" />
@@ -2358,7 +2358,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-9" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=20;" value="loop" vertex="1">
-          <mxGeometry height="642" width="930" x="-240" y="-93" as="geometry" />
+          <mxGeometry height="642" width="868" x="-228" y="-93" as="geometry" />
         </mxCell>
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[For each reservation until eligible reservation found or queue exhausted]" vertex="1">
           <mxGeometry height="30" width="425" x="-145" y="-93" as="geometry" />
@@ -2411,7 +2411,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-23" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
-          <mxGeometry height="280" width="890" x="-210" y="100" as="geometry" />
+          <mxGeometry height="280" width="838" x="-210" y="100" as="geometry" />
         </mxCell>
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[Member eligible]" vertex="1">
           <mxGeometry height="30" width="106" x="-134" y="100" as="geometry" />
@@ -2499,7 +2499,7 @@
         <mxCell id="SJu8KFnZqEnWo1J9wsxX-48" parent="1" style="html=1;whiteSpace=wrap;" value="stop evaluating queue" vertex="1">
           <mxGeometry height="20" width="250" x="-160" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="SJu8KFnZqEnWo1J9wsxX-49" parent="1" style="html=1;whiteSpace=wrap;" value="preserve reservation priority and continue to nex reservation" vertex="1">
+        <mxCell id="SJu8KFnZqEnWo1J9wsxX-49" parent="1" style="html=1;whiteSpace=wrap;" value="preserve reservation priority and continue to next reservation" vertex="1">
           <mxGeometry height="40" width="250" x="-160" y="420" as="geometry" />
         </mxCell>
       </root>
